@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.4">
+    <config>
+        <recursos>fotos</recursos>
+        <idioma>0</idioma>
+        <licencia></licencia>
+        <corfondo>F5F3AF</corfondo>
+        <cormensaxes>000000</cormensaxes>
+        <cortexto>000000</cortexto>
+        <titulo>Metales</titulo>
+        <autor>Melchor Hermosilla Checa</autor>
+        <informe>1</informe>
+        <botonson>1</botonson>
+        <maximizar>1</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="" modo="1" >CORRECTO</correcto>
+        <incorrecto son="" modo="1" >INCORRECTO</incorrecto>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>18</tipo>
+              <cabeceira>Propiedades de los materiales metálicos</cabeceira>
+              <pe>Arrastra las palabras para completar las frases</pe>
+              <modo>3</modo>
+              <completa ant="Son" post="a temperatura ambiente, excepto el mercurio.">sólidos</completa>
+              <completa ant="La" post="(la temperatura a la que se vuelven líquidos) suele ser muy alta.">temperatura de fusión</completa>
+              <completa ant="Conducen bien el calor y la" post=".">electricidad</completa>
+              <completa ant="Tienen buena" post=": aguantan bien los esfuerzos de tracción, compresión y flexión.">resistencia mecánica</completa>
+              <completa ant="Son" post=", es decir, se pueden estirar para formar alambres">dúctiles</completa>
+              <completa ant="Son" post=": se pueden construir láminas con ellos.">maleables</completa>
+        </paxina>
+        <paxina id="2" >
+              <tipo>47</tipo>
+              <cabeceira>Materiales metálicos férricos y no férricos</cabeceira>
+              <pe>Pon en cada grupo los diferentes metales</pe>
+              <caixa1>Metales férricos,Metales no ferricos</caixa1>
+              <nome caixa="1">Hierro dulce</nome>
+              <nome caixa="1">Acero</nome>
+              <nome caixa="1">Fundición</nome>
+              <nome caixa="2">Aluminio</nome>
+              <nome caixa="2">Cobre</nome>
+              <nome caixa="2">Niquel</nome>
+        </paxina>
+        <paxina id="3" >
+              <tipo>11</tipo>
+              <cabeceira>Formas comerciales de los metales</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="Alambre">04_alambres.jpg</cousa>
+              <cousa nome="Chapa">04_chapa.jpg</cousa>
+              <cousa nome="Largos">04_largos.jpg</cousa>
+              <cousa nome="Lingotes">04_lingotes.jpg</cousa>
+              <cousa nome="Perfiles">04_perfiles.jpg</cousa>
+        </paxina>
+        <paxina id="4" >
+              <tipo>3</tipo>
+              <cabeceira>Proceso de obtención del acero</cabeceira>
+              <pe>Resuelve el puzzle</pe>
+              <imaxe>alto_horno.png</imaxe>
+              <filas>3</filas>
+              <columnas>3</columnas>
+              <reixa>1</reixa>
+            <forma>1</forma>
+        </paxina>
+        <paxina id="5" >
+              <tipo>46</tipo>
+              <cabeceira>El hierro y el acero</cabeceira>
+              <pe>Une cada definición con el tipo de material</pe>
+              <etiqueta texto="Contiene más elementos además de hierro y acero"  posy="2">El hierro dulce</etiqueta>
+              <etiqueta texto="Es hierro casi puro con más del 99,9 %"  posy="5">Acero común</etiqueta>
+              <etiqueta texto="Tienen hierro y más cantidad de carbono que el acero"  posy="1">Acero aleado</etiqueta>
+              <etiqueta texto="Tiene cromo en su composición y no se oxidan"  posy="4">Acero inoxidable</etiqueta>
+              <etiqueta texto="Contiene solo hierro y carbono"  posy="3">Fundiciones</etiqueta>
+        </paxina>
+        <paxina id="6" >
+              <tipo>11</tipo>
+              <cabeceira>Siderurgia</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="Extracción mineral de la mina">06mina.jpg</cousa>
+              <cousa nome="Separación mena y ganga">06mena_ganga.jpg</cousa>
+              <cousa nome="Alto horno">06calcinaci_on.jpg</cousa>
+              <cousa nome="Horno de cubilote para fundiciones">06horno_cubilote.jpg</cousa>
+              <cousa nome="Material para el alto horno">materiales.jpg</cousa>
+        </paxina>
+        <paxina id="7" >
+              <tipo>47</tipo>
+              <cabeceira>Materiales pesados, ligeros y ultraligeros</cabeceira>
+              <pe>Pon en cada grupo los diferentes metales</pe>
+              <caixa1>Metales pesados,Metales ligeros,Metales ultraligeros</caixa1>
+              <nome caixa="1">Cobre</nome>
+              <nome caixa="1">Estaño</nome>
+              <nome caixa="2">Aluminio</nome>
+              <nome caixa="2">Titanio</nome>
+              <nome caixa="3">Magnesio</nome>
+              <nome caixa="3">Berilio</nome>
+        </paxina>
+        <paxina id="8" >
+              <tipo>46</tipo>
+              <cabeceira>Materiales metálicos no férricos</cabeceira>
+              <pe>Une con una línea el nombre del metal y su composición</pe>
+              <etiqueta texto="Aleación de cobre y cinc"  posy="4">Cobre</etiqueta>
+              <etiqueta texto="Metal poco denso, se usa en botes de refresco"  posy="3">Bronce</etiqueta>
+              <etiqueta texto="Aleación de cobre y estaño"  posy="1">Latón</etiqueta>
+              <etiqueta texto="Metal puro color rojo"  posy="5">Estaño</etiqueta>
+              <etiqueta texto="Metal blando que se utiliza en soldadura"  posy="2">Aluminio</etiqueta>
+              <etiqueta texto="Metal muy denso que se utiliza en protección de rayos x"  posy="6">Plomo</etiqueta>
+        </paxina>
+        <paxina id="9" >
+              <tipo>11</tipo>
+              <cabeceira>Metales y aleaciones no férricas</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="plata">08alpaca.jpg</cousa>
+              <cousa nome="bronce">08bronce.jpg</cousa>
+              <cousa nome="oro">oro.jpg</cousa>
+              <cousa nome="cobre">08cobre.jpg</cousa>
+              <cousa nome="latón">08laton.jpg</cousa>
+        </paxina>
+        <paxina id="10" >
+              <tipo>13</tipo>
+              <cabeceira>Objetos que se fabrican con metales y aleaciones no férricas</cabeceira>
+              <pe>Arrastra las etiquetas de los objetos al metal correspondiente</pe>
+              <unir texto="Cobre">cables eléctricos</unir>
+              <unir texto="Bronce">campanas</unir>
+              <unir texto="Latones">válvulas de gas y agua</unir>
+              <unir texto="Plata">cubiertos lujosos</unir>
+              <unir texto="Oro">joyería</unir>
+        </paxina>
+        <paxina id="11" >
+              <tipo>11</tipo>
+              <cabeceira>Estaño y aluminio</cabeceira>
+              <pe>Coloca el nombre a cada fotografía</pe>
+              <modo>3</modo>
+              <cousa nome="Aluminio perfil">10aluminio.jpeg</cousa>
+              <cousa nome="Estaño">10estano.jpg</cousa>
+              <cousa nome="Hojalata">10hojalata.jpeg</cousa>
+              <cousa nome="Aluminio chapa">10latas-aluminio.jpg</cousa>
+              <cousa nome="Aleación ligera de aluminio">10aleacion_ligera.jpg</cousa>
+        </paxina>
+        <paxina id="12" >
+              <tipo>18</tipo>
+              <cabeceira>Definición de hojalata</cabeceira>
+              <pe>Selecciona las palabras adecuadas</pe>
+              <modo>3</modo>
+              <completa ant="La" post="es">hojalata</completa>
+              <completa ant="una" post="de">lámina</completa>
+              <completa ant="" post="recubierta">acero</completa>
+              <completa ant="de" post="">estaño</completa>
+        </paxina>
+        <paxina id="13" >
+              <tipo>39</tipo>
+              <cabeceira>Productos fabricados con metales</cabeceira>
+              <pe>Une por parejas los productos fabricados con el mismo metal</pe>
+              <modo>1</modo>
+            <parellas imaxe="12reja_acero.jpg" texto="Acero">12cables_de_acero_galvanizado.jpg</parellas>
+              <parellas imaxe="12lata-de-aluminio.jpg" texto="Aluminio">12aluminio_perfil.jpg</parellas>
+              <parellas imaxe="12cables_cobre.jpg" texto="Cobre">12cobre.jpg</parellas>
+              <parellas imaxe="12estano_soldadura.jpg" texto="Estaño">12estano_soldador.jpg</parellas>
+              <parellas imaxe="12bronce.jpg" texto="Bronce">12Bronce_campana.jpg</parellas>
+              <parellas imaxe="12acero_cazuela.jpg" texto="Acero inoxidable">12fregadero-de-acero-inoxidable.jpg</parellas>
+              <cfondo>F5F3AF</cfondo>
+              <ctapa>000000</ctapa>
+        </paxina>
+        <paxina id="14" >
+              <tipo>18</tipo>
+              <cabeceira>Definición de aleación ligera</cabeceira>
+              <modo>3</modo>
+              <completa ant="Es una aleación compuesta de" post="aleado con">aluminio</completa>
+              <completa ant="otros" post=".">metales</completa>
+              <completa ant="Es" post="">ligera</completa>
+              <completa ant="y" post="">resistente</completa>
+        </paxina>
+        <paxina id="15" >
+              <tipo>4</tipo>
+              <cabeceira>Sopa de letras</cabeceira>
+              <pe>Busca los nombres de los metales en la sopa de letras</pe>
+              <modo>2</modo>
+              <sopa enun="08cobre.jpg">cobre</sopa>
+              <sopa enun="12cables_de_acero_galvanizado.jpg">acero</sopa>
+              <sopa enun="10aluminio.jpeg">aluminio</sopa>
+              <sopa enun="08bronce.jpg">bronce</sopa>
+              <sopa enun="10estano.jpg">estaño</sopa>
+              <sopa enun="oro.jpg">oro</sopa>
+              <sopa enun="10hojalata.jpeg">hojalata</sopa>
+              <sopa enun="08alpaca.jpg">plata</sopa>
+              <enunciado>1</enunciado>
+              <colorea>1</colorea>
+              <cadro>1</cadro>
+        </paxina>
+    </libro>
+</lim>
